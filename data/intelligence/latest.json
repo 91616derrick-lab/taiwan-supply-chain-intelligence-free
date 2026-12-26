@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-25T19:11:43.385Z",
-  "runId": "tw-2026-12-26-0311",
+  "generatedAt": "2026-12-26T03:14:30.005Z",
+  "runId": "tw-2026-12-26-1114",
   "runType": "morning",
   "engine": {
     "mode": "rule_based",
@@ -31,49 +31,49 @@
         "sourceId": "reuters-tech",
         "scope": "source_fetch",
         "message": "fetch failed",
-        "at": "2026-12-25T19:11:43.385Z"
+        "at": "2026-12-26T03:14:30.005Z"
       },
       {
         "sourceId": "nvidia-news",
         "scope": "source_fetch",
         "message": "No parseable articles found",
-        "at": "2026-12-25T19:11:43.385Z"
+        "at": "2026-12-26T03:14:30.005Z"
       },
       {
         "sourceId": "tsmc-pr",
         "scope": "source_fetch",
         "message": "HTTP 403",
-        "at": "2026-12-25T19:11:43.385Z"
+        "at": "2026-12-26T03:14:30.005Z"
       },
       {
         "sourceId": "eia-today",
         "scope": "source_fetch",
         "message": "HTTP 404",
-        "at": "2026-12-25T19:11:43.385Z"
+        "at": "2026-12-26T03:14:30.005Z"
       },
       {
         "sourceId": "trendforce",
         "scope": "source_fetch",
         "message": "HTTP 404",
-        "at": "2026-12-25T19:11:43.385Z"
+        "at": "2026-12-26T03:14:30.005Z"
       },
       {
         "sourceId": "amd-news",
         "scope": "source_fetch",
         "message": "The operation was aborted due to timeout",
-        "at": "2026-12-25T19:11:43.385Z"
+        "at": "2026-12-26T03:14:30.005Z"
       }
     ]
   },
   "executiveSummary": "本次情報以規則引擎整理公開來源，最高優先序主題為 SEMI EXPORT CONTROL、TSMC CAPEX、TSMC CAPEX。所有內容僅供研究與教育用途，不構成個人化投資建議。 本次有 6 個來源或本機 AI 警訊，已寫入 /doctor。",
   "events": [
     {
-      "id": "tw-2026-12-26-0311-event-01",
+      "id": "tw-2026-12-26-1114-event-01",
       "category": "SEMI_EXPORT_CONTROL",
       "title": "Semiconductor news source temporarily unavailable",
       "url": "https://feeds.reuters.com/reuters/technologyNews",
       "publisher": "Reuters",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "Reuters technology feed could not be parsed. Keep monitoring chip demand, export controls, and supplier commentary through primary filings. This fallback exists so the workflow can produce diagnostics instead of failing silently.",
       "whyItMatters": "此事件可能改變 半導體、設備材料、先進製程、IC 設計 的訂單、成本或風險溢價，需用公司公告與後續數據驗證。",
       "sourceCategory": "semiconductor",
@@ -253,7 +253,7 @@
       ]
     },
     {
-      "id": "tw-2026-12-26-0311-event-02",
+      "id": "tw-2026-12-26-1114-event-02",
       "category": "TSMC_CAPEX",
       "title": "Qnity Enters Agreement to Acquire Taiwan Campus to Meet Accelerating AI Demand for Advanced Chips and Advanced Packaging",
       "url": "https://www.semiconductor-digest.com/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging",
@@ -439,7 +439,7 @@
       ]
     },
     {
-      "id": "tw-2026-12-26-0311-event-03",
+      "id": "tw-2026-12-26-1114-event-03",
       "category": "TSMC_CAPEX",
       "title": "A &#8220;Second Skin&#8221; That Changes Color on Command: Ultrathin Display Stretches, Bends and Breathes",
       "url": "https://www.semiconductor-digest.com/a-second-skin-that-changes-color-on-command-ultrathin-display-stretches-bends-and-breathes/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=a-second-skin-that-changes-color-on-command-ultrathin-display-stretches-bends-and-breathes",
@@ -625,7 +625,7 @@
       ]
     },
     {
-      "id": "tw-2026-12-26-0311-event-04",
+      "id": "tw-2026-12-26-1114-event-04",
       "category": "TSMC_CAPEX",
       "title": "Sivers Semiconductors Announces $5.8M Initial InP Laser Purchase Order from WT Microelectronics",
       "url": "https://www.semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics",
@@ -811,7 +811,7 @@
       ]
     },
     {
-      "id": "tw-2026-12-26-0311-event-05",
+      "id": "tw-2026-12-26-1114-event-05",
       "category": "SEMI_EXPORT_CONTROL",
       "title": "SIA Releases Statement on Congressional Passage of Semiconductor Export Control Legislation",
       "url": "https://www.semiconductor-digest.com/sia-releases-statement-on-congressional-passage-of-semiconductor-export-control-legislation/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=sia-releases-statement-on-congressional-passage-of-semiconductor-export-control-legislation",
@@ -996,7 +996,7 @@
       ]
     },
     {
-      "id": "tw-2026-12-26-0311-event-06",
+      "id": "tw-2026-12-26-1114-event-06",
       "category": "TSMC_CAPEX",
       "title": "Gigaphoton Enhances Laser Data Delivery Capabilities of Fabscape",
       "url": "https://www.semiconductor-digest.com/gigaphoton-enhances-laser-data-delivery-capabilities-of-fabscape/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=gigaphoton-enhances-laser-data-delivery-capabilities-of-fabscape",
@@ -1182,12 +1182,12 @@
       ]
     },
     {
-      "id": "tw-2026-12-26-0311-event-07",
+      "id": "tw-2026-12-26-1114-event-07",
       "category": "NVIDIA_SUPPLY_CHAIN",
       "title": "NVIDIA newsroom feed unavailable",
       "url": "https://nvidianews.nvidia.com/news?pagetemplate=rss",
       "publisher": "NVIDIA",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "NVIDIA primary feed could not be parsed. Watch accelerator launches, networking updates, and supply-chain references. This fallback exists so the workflow can produce diagnostics instead of failing silently.",
       "whyItMatters": "此事件可能改變 AI 晶片、先進封裝、伺服器代工、PCB 的訂單、成本或風險溢價，需用公司公告與後續數據驗證。",
       "sourceCategory": "Nvidia / AMD / Broadcom",
@@ -1368,12 +1368,12 @@
       ]
     },
     {
-      "id": "tw-2026-12-26-0311-event-08",
+      "id": "tw-2026-12-26-1114-event-08",
       "category": "NVIDIA_SUPPLY_CHAIN",
       "title": "AMD newsroom feed unavailable",
       "url": "https://www.amd.com/en/newsroom/rss.xml",
       "publisher": "AMD",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "AMD primary feed could not be parsed. Monitor AI accelerator cadence, hyperscaler adoption, and server CPU demand. This fallback exists so the workflow can produce diagnostics instead of failing silently.",
       "whyItMatters": "此事件可能改變 AI 晶片、先進封裝、伺服器代工、PCB 的訂單、成本或風險溢價，需用公司公告與後續數據驗證。",
       "sourceCategory": "Nvidia / AMD / Broadcom",
@@ -1554,12 +1554,12 @@
       ]
     },
     {
-      "id": "tw-2026-12-26-0311-event-09",
+      "id": "tw-2026-12-26-1114-event-09",
       "category": "TSMC_CAPEX",
       "title": "TSMC press page metadata unavailable",
       "url": "https://pr.tsmc.com/english/news?type=press",
       "publisher": "TSMC",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "TSMC press page metadata could not be retrieved. Check official monthly revenue, investor materials, and capex commentary. This fallback exists so the workflow can produce diagnostics instead of failing silently.",
       "whyItMatters": "此事件可能改變 晶圓代工、半導體設備、材料、先進封裝 的訂單、成本或風險溢價，需用公司公告與後續數據驗證。",
       "sourceCategory": "TSMC / ASML / semiconductor equipment",
@@ -1740,12 +1740,12 @@
       ]
     },
     {
-      "id": "tw-2026-12-26-0311-event-10",
+      "id": "tw-2026-12-26-1114-event-10",
       "category": "TAIWAN_GEOPOLITICS",
       "title": "TWSE Press Release - Taiwan Stock Exchange Corporation",
       "url": "https://www.twse.com.tw/en/news/newsList",
       "publisher": "TWSE",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "TWSE public page could not be parsed. Use MOPS and TWSE announcements to confirm exchange-level changes.",
       "whyItMatters": "此事件可能改變 半導體、航運、金融、出口供應鏈 的訂單、成本或風險溢價，需用公司公告與後續數據驗證。",
       "sourceCategory": "Taiwan market / MOPS / TWSE",
@@ -1925,12 +1925,12 @@
       ]
     },
     {
-      "id": "tw-2026-12-26-0311-event-11",
+      "id": "tw-2026-12-26-1114-event-11",
       "category": "FED_RATE",
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
       "publisher": "Federal Reserve",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "whyItMatters": "此事件可能改變 金融、出口公司、高估值成長股、資本設備 的訂單、成本或風險溢價，需用公司公告與後續數據驗證。",
       "sourceCategory": "macro / Fed / rates / FX",
@@ -2110,12 +2110,12 @@
       ]
     },
     {
-      "id": "tw-2026-12-26-0311-event-12",
+      "id": "tw-2026-12-26-1114-event-12",
       "category": "FED_RATE",
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
       "publisher": "Federal Reserve",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "whyItMatters": "此事件可能改變 金融、出口公司、高估值成長股、資本設備 的訂單、成本或風險溢價，需用公司公告與後續數據驗證。",
       "sourceCategory": "macro / Fed / rates / FX",
@@ -2295,12 +2295,12 @@
       ]
     },
     {
-      "id": "tw-2026-12-26-0311-event-13",
+      "id": "tw-2026-12-26-1114-event-13",
       "category": "FED_RATE",
       "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
       "publisher": "Federal Reserve",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
       "whyItMatters": "此事件可能改變 金融、出口公司、高估值成長股、資本設備 的訂單、成本或風險溢價，需用公司公告與後續數據驗證。",
       "sourceCategory": "macro / Fed / rates / FX",
@@ -2480,12 +2480,12 @@
       ]
     },
     {
-      "id": "tw-2026-12-26-0311-event-14",
+      "id": "tw-2026-12-26-1114-event-14",
       "category": "FED_RATE",
       "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
       "publisher": "Federal Reserve",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "whyItMatters": "此事件可能改變 金融、出口公司、高估值成長股、資本設備 的訂單、成本或風險溢價，需用公司公告與後續數據驗證。",
       "sourceCategory": "macro / Fed / rates / FX",
@@ -2665,12 +2665,12 @@
       ]
     },
     {
-      "id": "tw-2026-12-26-0311-event-15",
+      "id": "tw-2026-12-26-1114-event-15",
       "category": "FED_RATE",
       "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
       "publisher": "Federal Reserve",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "whyItMatters": "此事件可能改變 金融、出口公司、高估值成長股、資本設備 的訂單、成本或風險溢價，需用公司公告與後續數據驗證。",
       "sourceCategory": "macro / Fed / rates / FX",
@@ -2850,12 +2850,12 @@
       ]
     },
     {
-      "id": "tw-2026-12-26-0311-event-16",
+      "id": "tw-2026-12-26-1114-event-16",
       "category": "TRADE_TARIFF",
       "title": "Press Releases",
       "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases",
       "publisher": "USTR",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "Press releases are added to the USTR website as they are released. See the most current updates below, and check back on a regular basis for USTR news.",
       "whyItMatters": "此事件可能改變 出口供應鏈、硬體組裝、航運、中國曝險 的訂單、成本或風險溢價，需用公司公告與後續數據驗證。",
       "sourceCategory": "geopolitics / trade policy",
@@ -3035,12 +3035,12 @@
       ]
     },
     {
-      "id": "tw-2026-12-26-0311-event-17",
+      "id": "tw-2026-12-26-1114-event-17",
       "category": "DATA_CENTER_POWER",
       "title": "EIA energy feed unavailable",
       "url": "https://www.eia.gov/todayinenergy/rss.php",
       "publisher": "U.S. Energy Information Administration",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "EIA feed could not be parsed. Monitor energy prices and power availability for data-center and manufacturing cost pressure. This fallback exists so the workflow can produce diagnostics instead of failing silently.",
       "whyItMatters": "此事件可能改變 電源供應、散熱、電網設備、資料中心基礎建設 的訂單、成本或風險溢價，需用公司公告與後續數據驗證。",
       "sourceCategory": "energy",
@@ -3221,7 +3221,7 @@
       ]
     },
     {
-      "id": "tw-2026-12-26-0311-event-18",
+      "id": "tw-2026-12-26-1114-event-18",
       "category": "SHIPPING_DISRUPTION",
       "title": "The &#8216;ingenious strategy&#8217; behind most truckers&#8217; least favorite week of the year: International Roadcheck",
       "url": "https://www.freightwaves.com/news/the-ingenious-strategy-behind-most-truck-drivers-least-favorite-week-of-the-year",
@@ -3406,7 +3406,7 @@
       ]
     },
     {
-      "id": "tw-2026-12-26-0311-event-19",
+      "id": "tw-2026-12-26-1114-event-19",
       "category": "SHIPPING_DISRUPTION",
       "title": "Why the Northeast is quietly running out of diesel",
       "url": "https://www.freightwaves.com/news/why-the-northeast-is-quietly-running-out-of-diesel",
@@ -3591,7 +3591,7 @@
       ]
     },
     {
-      "id": "tw-2026-12-26-0311-event-20",
+      "id": "tw-2026-12-26-1114-event-20",
       "category": "SHIPPING_DISRUPTION",
       "title": "Exclusive: Central Freight Lines to shut down after 96 years",
       "url": "https://www.freightwaves.com/news/exclusive-central-freight-lines-to-shut-down-after-96-years",
@@ -3796,22 +3796,22 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-01",
-        "tw-2026-12-26-0311-event-02",
-        "tw-2026-12-26-0311-event-03",
-        "tw-2026-12-26-0311-event-04",
-        "tw-2026-12-26-0311-event-05",
-        "tw-2026-12-26-0311-event-06",
-        "tw-2026-12-26-0311-event-07",
-        "tw-2026-12-26-0311-event-08",
-        "tw-2026-12-26-0311-event-09",
-        "tw-2026-12-26-0311-event-10",
-        "tw-2026-12-26-0311-event-11",
-        "tw-2026-12-26-0311-event-12",
-        "tw-2026-12-26-0311-event-13",
-        "tw-2026-12-26-0311-event-14",
-        "tw-2026-12-26-0311-event-15",
-        "tw-2026-12-26-0311-event-16"
+        "tw-2026-12-26-1114-event-01",
+        "tw-2026-12-26-1114-event-02",
+        "tw-2026-12-26-1114-event-03",
+        "tw-2026-12-26-1114-event-04",
+        "tw-2026-12-26-1114-event-05",
+        "tw-2026-12-26-1114-event-06",
+        "tw-2026-12-26-1114-event-07",
+        "tw-2026-12-26-1114-event-08",
+        "tw-2026-12-26-1114-event-09",
+        "tw-2026-12-26-1114-event-10",
+        "tw-2026-12-26-1114-event-11",
+        "tw-2026-12-26-1114-event-12",
+        "tw-2026-12-26-1114-event-13",
+        "tw-2026-12-26-1114-event-14",
+        "tw-2026-12-26-1114-event-15",
+        "tw-2026-12-26-1114-event-16"
       ],
       "sensitivityTags": [
         "TSMC_CAPEX",
@@ -3839,13 +3839,13 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-01",
-        "tw-2026-12-26-0311-event-02",
-        "tw-2026-12-26-0311-event-03",
-        "tw-2026-12-26-0311-event-04",
-        "tw-2026-12-26-0311-event-05",
-        "tw-2026-12-26-0311-event-06",
-        "tw-2026-12-26-0311-event-09"
+        "tw-2026-12-26-1114-event-01",
+        "tw-2026-12-26-1114-event-02",
+        "tw-2026-12-26-1114-event-03",
+        "tw-2026-12-26-1114-event-04",
+        "tw-2026-12-26-1114-event-05",
+        "tw-2026-12-26-1114-event-06",
+        "tw-2026-12-26-1114-event-09"
       ],
       "sensitivityTags": []
     },
@@ -3868,13 +3868,13 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-01",
-        "tw-2026-12-26-0311-event-02",
-        "tw-2026-12-26-0311-event-03",
-        "tw-2026-12-26-0311-event-04",
-        "tw-2026-12-26-0311-event-05",
-        "tw-2026-12-26-0311-event-06",
-        "tw-2026-12-26-0311-event-09"
+        "tw-2026-12-26-1114-event-01",
+        "tw-2026-12-26-1114-event-02",
+        "tw-2026-12-26-1114-event-03",
+        "tw-2026-12-26-1114-event-04",
+        "tw-2026-12-26-1114-event-05",
+        "tw-2026-12-26-1114-event-06",
+        "tw-2026-12-26-1114-event-09"
       ],
       "sensitivityTags": []
     },
@@ -3897,16 +3897,16 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-01",
-        "tw-2026-12-26-0311-event-02",
-        "tw-2026-12-26-0311-event-03",
-        "tw-2026-12-26-0311-event-04",
-        "tw-2026-12-26-0311-event-05",
-        "tw-2026-12-26-0311-event-06",
-        "tw-2026-12-26-0311-event-07",
-        "tw-2026-12-26-0311-event-08",
-        "tw-2026-12-26-0311-event-09",
-        "tw-2026-12-26-0311-event-16"
+        "tw-2026-12-26-1114-event-01",
+        "tw-2026-12-26-1114-event-02",
+        "tw-2026-12-26-1114-event-03",
+        "tw-2026-12-26-1114-event-04",
+        "tw-2026-12-26-1114-event-05",
+        "tw-2026-12-26-1114-event-06",
+        "tw-2026-12-26-1114-event-07",
+        "tw-2026-12-26-1114-event-08",
+        "tw-2026-12-26-1114-event-09",
+        "tw-2026-12-26-1114-event-16"
       ],
       "sensitivityTags": [
         "AI_SERVER_DEMAND",
@@ -3933,14 +3933,14 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-02",
-        "tw-2026-12-26-0311-event-03",
-        "tw-2026-12-26-0311-event-04",
-        "tw-2026-12-26-0311-event-06",
-        "tw-2026-12-26-0311-event-07",
-        "tw-2026-12-26-0311-event-08",
-        "tw-2026-12-26-0311-event-09",
-        "tw-2026-12-26-0311-event-17"
+        "tw-2026-12-26-1114-event-02",
+        "tw-2026-12-26-1114-event-03",
+        "tw-2026-12-26-1114-event-04",
+        "tw-2026-12-26-1114-event-06",
+        "tw-2026-12-26-1114-event-07",
+        "tw-2026-12-26-1114-event-08",
+        "tw-2026-12-26-1114-event-09",
+        "tw-2026-12-26-1114-event-17"
       ],
       "sensitivityTags": [
         "AI_SERVER_DEMAND",
@@ -3967,11 +3967,11 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-02",
-        "tw-2026-12-26-0311-event-03",
-        "tw-2026-12-26-0311-event-04",
-        "tw-2026-12-26-0311-event-06",
-        "tw-2026-12-26-0311-event-09"
+        "tw-2026-12-26-1114-event-02",
+        "tw-2026-12-26-1114-event-03",
+        "tw-2026-12-26-1114-event-04",
+        "tw-2026-12-26-1114-event-06",
+        "tw-2026-12-26-1114-event-09"
       ],
       "sensitivityTags": []
     },
@@ -3994,11 +3994,11 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-02",
-        "tw-2026-12-26-0311-event-03",
-        "tw-2026-12-26-0311-event-04",
-        "tw-2026-12-26-0311-event-06",
-        "tw-2026-12-26-0311-event-09"
+        "tw-2026-12-26-1114-event-02",
+        "tw-2026-12-26-1114-event-03",
+        "tw-2026-12-26-1114-event-04",
+        "tw-2026-12-26-1114-event-06",
+        "tw-2026-12-26-1114-event-09"
       ],
       "sensitivityTags": []
     },
@@ -4021,11 +4021,11 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-02",
-        "tw-2026-12-26-0311-event-03",
-        "tw-2026-12-26-0311-event-04",
-        "tw-2026-12-26-0311-event-06",
-        "tw-2026-12-26-0311-event-09"
+        "tw-2026-12-26-1114-event-02",
+        "tw-2026-12-26-1114-event-03",
+        "tw-2026-12-26-1114-event-04",
+        "tw-2026-12-26-1114-event-06",
+        "tw-2026-12-26-1114-event-09"
       ],
       "sensitivityTags": []
     },
@@ -4048,11 +4048,11 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-02",
-        "tw-2026-12-26-0311-event-03",
-        "tw-2026-12-26-0311-event-04",
-        "tw-2026-12-26-0311-event-06",
-        "tw-2026-12-26-0311-event-09"
+        "tw-2026-12-26-1114-event-02",
+        "tw-2026-12-26-1114-event-03",
+        "tw-2026-12-26-1114-event-04",
+        "tw-2026-12-26-1114-event-06",
+        "tw-2026-12-26-1114-event-09"
       ],
       "sensitivityTags": []
     },
@@ -4075,11 +4075,11 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-02",
-        "tw-2026-12-26-0311-event-03",
-        "tw-2026-12-26-0311-event-04",
-        "tw-2026-12-26-0311-event-06",
-        "tw-2026-12-26-0311-event-09"
+        "tw-2026-12-26-1114-event-02",
+        "tw-2026-12-26-1114-event-03",
+        "tw-2026-12-26-1114-event-04",
+        "tw-2026-12-26-1114-event-06",
+        "tw-2026-12-26-1114-event-09"
       ],
       "sensitivityTags": []
     },
@@ -4102,11 +4102,11 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-02",
-        "tw-2026-12-26-0311-event-03",
-        "tw-2026-12-26-0311-event-04",
-        "tw-2026-12-26-0311-event-06",
-        "tw-2026-12-26-0311-event-09"
+        "tw-2026-12-26-1114-event-02",
+        "tw-2026-12-26-1114-event-03",
+        "tw-2026-12-26-1114-event-04",
+        "tw-2026-12-26-1114-event-06",
+        "tw-2026-12-26-1114-event-09"
       ],
       "sensitivityTags": []
     },
@@ -4129,11 +4129,11 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-02",
-        "tw-2026-12-26-0311-event-03",
-        "tw-2026-12-26-0311-event-04",
-        "tw-2026-12-26-0311-event-06",
-        "tw-2026-12-26-0311-event-09"
+        "tw-2026-12-26-1114-event-02",
+        "tw-2026-12-26-1114-event-03",
+        "tw-2026-12-26-1114-event-04",
+        "tw-2026-12-26-1114-event-06",
+        "tw-2026-12-26-1114-event-09"
       ],
       "sensitivityTags": []
     },
@@ -4156,14 +4156,14 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-02",
-        "tw-2026-12-26-0311-event-03",
-        "tw-2026-12-26-0311-event-04",
-        "tw-2026-12-26-0311-event-06",
-        "tw-2026-12-26-0311-event-07",
-        "tw-2026-12-26-0311-event-08",
-        "tw-2026-12-26-0311-event-09",
-        "tw-2026-12-26-0311-event-17"
+        "tw-2026-12-26-1114-event-02",
+        "tw-2026-12-26-1114-event-03",
+        "tw-2026-12-26-1114-event-04",
+        "tw-2026-12-26-1114-event-06",
+        "tw-2026-12-26-1114-event-07",
+        "tw-2026-12-26-1114-event-08",
+        "tw-2026-12-26-1114-event-09",
+        "tw-2026-12-26-1114-event-17"
       ],
       "sensitivityTags": [
         "DATA_CENTER_POWER",
@@ -4190,14 +4190,14 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-02",
-        "tw-2026-12-26-0311-event-03",
-        "tw-2026-12-26-0311-event-04",
-        "tw-2026-12-26-0311-event-06",
-        "tw-2026-12-26-0311-event-07",
-        "tw-2026-12-26-0311-event-08",
-        "tw-2026-12-26-0311-event-09",
-        "tw-2026-12-26-0311-event-17"
+        "tw-2026-12-26-1114-event-02",
+        "tw-2026-12-26-1114-event-03",
+        "tw-2026-12-26-1114-event-04",
+        "tw-2026-12-26-1114-event-06",
+        "tw-2026-12-26-1114-event-07",
+        "tw-2026-12-26-1114-event-08",
+        "tw-2026-12-26-1114-event-09",
+        "tw-2026-12-26-1114-event-17"
       ],
       "sensitivityTags": [
         "AI_SERVER_DEMAND",
@@ -4223,17 +4223,17 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-01",
-        "tw-2026-12-26-0311-event-05",
-        "tw-2026-12-26-0311-event-07",
-        "tw-2026-12-26-0311-event-08",
-        "tw-2026-12-26-0311-event-10",
-        "tw-2026-12-26-0311-event-11",
-        "tw-2026-12-26-0311-event-12",
-        "tw-2026-12-26-0311-event-13",
-        "tw-2026-12-26-0311-event-14",
-        "tw-2026-12-26-0311-event-15",
-        "tw-2026-12-26-0311-event-16"
+        "tw-2026-12-26-1114-event-01",
+        "tw-2026-12-26-1114-event-05",
+        "tw-2026-12-26-1114-event-07",
+        "tw-2026-12-26-1114-event-08",
+        "tw-2026-12-26-1114-event-10",
+        "tw-2026-12-26-1114-event-11",
+        "tw-2026-12-26-1114-event-12",
+        "tw-2026-12-26-1114-event-13",
+        "tw-2026-12-26-1114-event-14",
+        "tw-2026-12-26-1114-event-15",
+        "tw-2026-12-26-1114-event-16"
       ],
       "sensitivityTags": [
         "AI_SERVER_DEMAND",
@@ -4259,15 +4259,15 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-01",
-        "tw-2026-12-26-0311-event-05",
-        "tw-2026-12-26-0311-event-10",
-        "tw-2026-12-26-0311-event-11",
-        "tw-2026-12-26-0311-event-12",
-        "tw-2026-12-26-0311-event-13",
-        "tw-2026-12-26-0311-event-14",
-        "tw-2026-12-26-0311-event-15",
-        "tw-2026-12-26-0311-event-16"
+        "tw-2026-12-26-1114-event-01",
+        "tw-2026-12-26-1114-event-05",
+        "tw-2026-12-26-1114-event-10",
+        "tw-2026-12-26-1114-event-11",
+        "tw-2026-12-26-1114-event-12",
+        "tw-2026-12-26-1114-event-13",
+        "tw-2026-12-26-1114-event-14",
+        "tw-2026-12-26-1114-event-15",
+        "tw-2026-12-26-1114-event-16"
       ],
       "sensitivityTags": []
     },
@@ -4290,15 +4290,15 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-07",
-        "tw-2026-12-26-0311-event-08",
-        "tw-2026-12-26-0311-event-11",
-        "tw-2026-12-26-0311-event-12",
-        "tw-2026-12-26-0311-event-13",
-        "tw-2026-12-26-0311-event-14",
-        "tw-2026-12-26-0311-event-15",
-        "tw-2026-12-26-0311-event-16",
-        "tw-2026-12-26-0311-event-17"
+        "tw-2026-12-26-1114-event-07",
+        "tw-2026-12-26-1114-event-08",
+        "tw-2026-12-26-1114-event-11",
+        "tw-2026-12-26-1114-event-12",
+        "tw-2026-12-26-1114-event-13",
+        "tw-2026-12-26-1114-event-14",
+        "tw-2026-12-26-1114-event-15",
+        "tw-2026-12-26-1114-event-16",
+        "tw-2026-12-26-1114-event-17"
       ],
       "sensitivityTags": [
         "AI_SERVER_DEMAND",
@@ -4325,14 +4325,14 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-07",
-        "tw-2026-12-26-0311-event-08",
-        "tw-2026-12-26-0311-event-11",
-        "tw-2026-12-26-0311-event-12",
-        "tw-2026-12-26-0311-event-13",
-        "tw-2026-12-26-0311-event-14",
-        "tw-2026-12-26-0311-event-15",
-        "tw-2026-12-26-0311-event-16"
+        "tw-2026-12-26-1114-event-07",
+        "tw-2026-12-26-1114-event-08",
+        "tw-2026-12-26-1114-event-11",
+        "tw-2026-12-26-1114-event-12",
+        "tw-2026-12-26-1114-event-13",
+        "tw-2026-12-26-1114-event-14",
+        "tw-2026-12-26-1114-event-15",
+        "tw-2026-12-26-1114-event-16"
       ],
       "sensitivityTags": [
         "AI_SERVER_DEMAND",
@@ -4359,14 +4359,14 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-07",
-        "tw-2026-12-26-0311-event-08",
-        "tw-2026-12-26-0311-event-11",
-        "tw-2026-12-26-0311-event-12",
-        "tw-2026-12-26-0311-event-13",
-        "tw-2026-12-26-0311-event-14",
-        "tw-2026-12-26-0311-event-15",
-        "tw-2026-12-26-0311-event-16"
+        "tw-2026-12-26-1114-event-07",
+        "tw-2026-12-26-1114-event-08",
+        "tw-2026-12-26-1114-event-11",
+        "tw-2026-12-26-1114-event-12",
+        "tw-2026-12-26-1114-event-13",
+        "tw-2026-12-26-1114-event-14",
+        "tw-2026-12-26-1114-event-15",
+        "tw-2026-12-26-1114-event-16"
       ],
       "sensitivityTags": [
         "AI_SERVER_DEMAND",
@@ -4393,15 +4393,15 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-07",
-        "tw-2026-12-26-0311-event-08",
-        "tw-2026-12-26-0311-event-11",
-        "tw-2026-12-26-0311-event-12",
-        "tw-2026-12-26-0311-event-13",
-        "tw-2026-12-26-0311-event-14",
-        "tw-2026-12-26-0311-event-15",
-        "tw-2026-12-26-0311-event-16",
-        "tw-2026-12-26-0311-event-17"
+        "tw-2026-12-26-1114-event-07",
+        "tw-2026-12-26-1114-event-08",
+        "tw-2026-12-26-1114-event-11",
+        "tw-2026-12-26-1114-event-12",
+        "tw-2026-12-26-1114-event-13",
+        "tw-2026-12-26-1114-event-14",
+        "tw-2026-12-26-1114-event-15",
+        "tw-2026-12-26-1114-event-16",
+        "tw-2026-12-26-1114-event-17"
       ],
       "sensitivityTags": [
         "AI_SERVER_DEMAND",
@@ -4428,12 +4428,12 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-10",
-        "tw-2026-12-26-0311-event-11",
-        "tw-2026-12-26-0311-event-12",
-        "tw-2026-12-26-0311-event-13",
-        "tw-2026-12-26-0311-event-14",
-        "tw-2026-12-26-0311-event-15"
+        "tw-2026-12-26-1114-event-10",
+        "tw-2026-12-26-1114-event-11",
+        "tw-2026-12-26-1114-event-12",
+        "tw-2026-12-26-1114-event-13",
+        "tw-2026-12-26-1114-event-14",
+        "tw-2026-12-26-1114-event-15"
       ],
       "sensitivityTags": [
         "FED_RATE",
@@ -4460,12 +4460,12 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-10",
-        "tw-2026-12-26-0311-event-11",
-        "tw-2026-12-26-0311-event-12",
-        "tw-2026-12-26-0311-event-13",
-        "tw-2026-12-26-0311-event-14",
-        "tw-2026-12-26-0311-event-15"
+        "tw-2026-12-26-1114-event-10",
+        "tw-2026-12-26-1114-event-11",
+        "tw-2026-12-26-1114-event-12",
+        "tw-2026-12-26-1114-event-13",
+        "tw-2026-12-26-1114-event-14",
+        "tw-2026-12-26-1114-event-15"
       ],
       "sensitivityTags": []
     },
@@ -4488,12 +4488,12 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-10",
-        "tw-2026-12-26-0311-event-11",
-        "tw-2026-12-26-0311-event-12",
-        "tw-2026-12-26-0311-event-13",
-        "tw-2026-12-26-0311-event-14",
-        "tw-2026-12-26-0311-event-15"
+        "tw-2026-12-26-1114-event-10",
+        "tw-2026-12-26-1114-event-11",
+        "tw-2026-12-26-1114-event-12",
+        "tw-2026-12-26-1114-event-13",
+        "tw-2026-12-26-1114-event-14",
+        "tw-2026-12-26-1114-event-15"
       ],
       "sensitivityTags": []
     },
@@ -4516,11 +4516,11 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-11",
-        "tw-2026-12-26-0311-event-12",
-        "tw-2026-12-26-0311-event-13",
-        "tw-2026-12-26-0311-event-14",
-        "tw-2026-12-26-0311-event-15"
+        "tw-2026-12-26-1114-event-11",
+        "tw-2026-12-26-1114-event-12",
+        "tw-2026-12-26-1114-event-13",
+        "tw-2026-12-26-1114-event-14",
+        "tw-2026-12-26-1114-event-15"
       ],
       "sensitivityTags": []
     },
@@ -4543,11 +4543,11 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-11",
-        "tw-2026-12-26-0311-event-12",
-        "tw-2026-12-26-0311-event-13",
-        "tw-2026-12-26-0311-event-14",
-        "tw-2026-12-26-0311-event-15"
+        "tw-2026-12-26-1114-event-11",
+        "tw-2026-12-26-1114-event-12",
+        "tw-2026-12-26-1114-event-13",
+        "tw-2026-12-26-1114-event-14",
+        "tw-2026-12-26-1114-event-15"
       ],
       "sensitivityTags": []
     },
@@ -4570,11 +4570,11 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-11",
-        "tw-2026-12-26-0311-event-12",
-        "tw-2026-12-26-0311-event-13",
-        "tw-2026-12-26-0311-event-14",
-        "tw-2026-12-26-0311-event-15"
+        "tw-2026-12-26-1114-event-11",
+        "tw-2026-12-26-1114-event-12",
+        "tw-2026-12-26-1114-event-13",
+        "tw-2026-12-26-1114-event-14",
+        "tw-2026-12-26-1114-event-15"
       ],
       "sensitivityTags": []
     },
@@ -4597,12 +4597,12 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-11",
-        "tw-2026-12-26-0311-event-12",
-        "tw-2026-12-26-0311-event-13",
-        "tw-2026-12-26-0311-event-14",
-        "tw-2026-12-26-0311-event-15",
-        "tw-2026-12-26-0311-event-16"
+        "tw-2026-12-26-1114-event-11",
+        "tw-2026-12-26-1114-event-12",
+        "tw-2026-12-26-1114-event-13",
+        "tw-2026-12-26-1114-event-14",
+        "tw-2026-12-26-1114-event-15",
+        "tw-2026-12-26-1114-event-16"
       ],
       "sensitivityTags": []
     },
@@ -4625,11 +4625,11 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-01",
-        "tw-2026-12-26-0311-event-05",
-        "tw-2026-12-26-0311-event-07",
-        "tw-2026-12-26-0311-event-08",
-        "tw-2026-12-26-0311-event-17"
+        "tw-2026-12-26-1114-event-01",
+        "tw-2026-12-26-1114-event-05",
+        "tw-2026-12-26-1114-event-07",
+        "tw-2026-12-26-1114-event-08",
+        "tw-2026-12-26-1114-event-17"
       ],
       "sensitivityTags": [
         "AI_SERVER_DEMAND",
@@ -4656,9 +4656,9 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-07",
-        "tw-2026-12-26-0311-event-08",
-        "tw-2026-12-26-0311-event-17"
+        "tw-2026-12-26-1114-event-07",
+        "tw-2026-12-26-1114-event-08",
+        "tw-2026-12-26-1114-event-17"
       ],
       "sensitivityTags": [
         "AI_SERVER_DEMAND",
@@ -4684,8 +4684,8 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-07",
-        "tw-2026-12-26-0311-event-08"
+        "tw-2026-12-26-1114-event-07",
+        "tw-2026-12-26-1114-event-08"
       ],
       "sensitivityTags": [
         "AI_SERVER_DEMAND",
@@ -4711,8 +4711,8 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-07",
-        "tw-2026-12-26-0311-event-08"
+        "tw-2026-12-26-1114-event-07",
+        "tw-2026-12-26-1114-event-08"
       ],
       "sensitivityTags": [
         "AI_SERVER_DEMAND",
@@ -4738,11 +4738,11 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-10",
-        "tw-2026-12-26-0311-event-16",
-        "tw-2026-12-26-0311-event-18",
-        "tw-2026-12-26-0311-event-19",
-        "tw-2026-12-26-0311-event-20"
+        "tw-2026-12-26-1114-event-10",
+        "tw-2026-12-26-1114-event-16",
+        "tw-2026-12-26-1114-event-18",
+        "tw-2026-12-26-1114-event-19",
+        "tw-2026-12-26-1114-event-20"
       ],
       "sensitivityTags": [
         "SHIPPING_DISRUPTION",
@@ -4769,11 +4769,11 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-10",
-        "tw-2026-12-26-0311-event-16",
-        "tw-2026-12-26-0311-event-18",
-        "tw-2026-12-26-0311-event-19",
-        "tw-2026-12-26-0311-event-20"
+        "tw-2026-12-26-1114-event-10",
+        "tw-2026-12-26-1114-event-16",
+        "tw-2026-12-26-1114-event-18",
+        "tw-2026-12-26-1114-event-19",
+        "tw-2026-12-26-1114-event-20"
       ],
       "sensitivityTags": [
         "SHIPPING_DISRUPTION",
@@ -4800,11 +4800,11 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-10",
-        "tw-2026-12-26-0311-event-16",
-        "tw-2026-12-26-0311-event-18",
-        "tw-2026-12-26-0311-event-19",
-        "tw-2026-12-26-0311-event-20"
+        "tw-2026-12-26-1114-event-10",
+        "tw-2026-12-26-1114-event-16",
+        "tw-2026-12-26-1114-event-18",
+        "tw-2026-12-26-1114-event-19",
+        "tw-2026-12-26-1114-event-20"
       ],
       "sensitivityTags": [
         "SHIPPING_DISRUPTION",
@@ -4831,10 +4831,10 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-10",
-        "tw-2026-12-26-0311-event-18",
-        "tw-2026-12-26-0311-event-19",
-        "tw-2026-12-26-0311-event-20"
+        "tw-2026-12-26-1114-event-10",
+        "tw-2026-12-26-1114-event-18",
+        "tw-2026-12-26-1114-event-19",
+        "tw-2026-12-26-1114-event-20"
       ],
       "sensitivityTags": []
     },
@@ -4857,10 +4857,10 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-01",
-        "tw-2026-12-26-0311-event-05",
-        "tw-2026-12-26-0311-event-10",
-        "tw-2026-12-26-0311-event-16"
+        "tw-2026-12-26-1114-event-01",
+        "tw-2026-12-26-1114-event-05",
+        "tw-2026-12-26-1114-event-10",
+        "tw-2026-12-26-1114-event-16"
       ],
       "sensitivityTags": []
     },
@@ -4883,8 +4883,8 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-01",
-        "tw-2026-12-26-0311-event-05"
+        "tw-2026-12-26-1114-event-01",
+        "tw-2026-12-26-1114-event-05"
       ],
       "sensitivityTags": []
     },
@@ -4907,8 +4907,8 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-01",
-        "tw-2026-12-26-0311-event-05"
+        "tw-2026-12-26-1114-event-01",
+        "tw-2026-12-26-1114-event-05"
       ],
       "sensitivityTags": []
     },
@@ -4931,8 +4931,8 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-01",
-        "tw-2026-12-26-0311-event-05"
+        "tw-2026-12-26-1114-event-01",
+        "tw-2026-12-26-1114-event-05"
       ],
       "sensitivityTags": []
     },
@@ -4955,8 +4955,8 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-01",
-        "tw-2026-12-26-0311-event-05"
+        "tw-2026-12-26-1114-event-01",
+        "tw-2026-12-26-1114-event-05"
       ],
       "sensitivityTags": []
     },
@@ -4979,8 +4979,8 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-01",
-        "tw-2026-12-26-0311-event-05"
+        "tw-2026-12-26-1114-event-01",
+        "tw-2026-12-26-1114-event-05"
       ],
       "sensitivityTags": []
     },
@@ -5003,9 +5003,9 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-01",
-        "tw-2026-12-26-0311-event-05",
-        "tw-2026-12-26-0311-event-10"
+        "tw-2026-12-26-1114-event-01",
+        "tw-2026-12-26-1114-event-05",
+        "tw-2026-12-26-1114-event-10"
       ],
       "sensitivityTags": []
     },
@@ -5028,7 +5028,7 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-17"
+        "tw-2026-12-26-1114-event-17"
       ],
       "sensitivityTags": []
     },
@@ -5051,7 +5051,7 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-17"
+        "tw-2026-12-26-1114-event-17"
       ],
       "sensitivityTags": []
     },
@@ -5074,7 +5074,7 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-17"
+        "tw-2026-12-26-1114-event-17"
       ],
       "sensitivityTags": []
     },
@@ -5097,7 +5097,7 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-17"
+        "tw-2026-12-26-1114-event-17"
       ],
       "sensitivityTags": []
     },
@@ -5120,7 +5120,7 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-17"
+        "tw-2026-12-26-1114-event-17"
       ],
       "sensitivityTags": []
     },
@@ -5143,7 +5143,7 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-17"
+        "tw-2026-12-26-1114-event-17"
       ],
       "sensitivityTags": []
     },
@@ -5166,7 +5166,7 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-17"
+        "tw-2026-12-26-1114-event-17"
       ],
       "sensitivityTags": []
     },
@@ -5189,7 +5189,7 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-10"
+        "tw-2026-12-26-1114-event-10"
       ],
       "sensitivityTags": []
     },
@@ -5212,7 +5212,7 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-10"
+        "tw-2026-12-26-1114-event-10"
       ],
       "sensitivityTags": []
     },
@@ -5235,9 +5235,9 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-18",
-        "tw-2026-12-26-0311-event-19",
-        "tw-2026-12-26-0311-event-20"
+        "tw-2026-12-26-1114-event-18",
+        "tw-2026-12-26-1114-event-19",
+        "tw-2026-12-26-1114-event-20"
       ],
       "sensitivityTags": []
     },
@@ -5260,9 +5260,9 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-18",
-        "tw-2026-12-26-0311-event-19",
-        "tw-2026-12-26-0311-event-20"
+        "tw-2026-12-26-1114-event-18",
+        "tw-2026-12-26-1114-event-19",
+        "tw-2026-12-26-1114-event-20"
       ],
       "sensitivityTags": []
     },
@@ -5285,9 +5285,9 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-18",
-        "tw-2026-12-26-0311-event-19",
-        "tw-2026-12-26-0311-event-20"
+        "tw-2026-12-26-1114-event-18",
+        "tw-2026-12-26-1114-event-19",
+        "tw-2026-12-26-1114-event-20"
       ],
       "sensitivityTags": []
     },
@@ -5310,9 +5310,9 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-18",
-        "tw-2026-12-26-0311-event-19",
-        "tw-2026-12-26-0311-event-20"
+        "tw-2026-12-26-1114-event-18",
+        "tw-2026-12-26-1114-event-19",
+        "tw-2026-12-26-1114-event-20"
       ],
       "sensitivityTags": []
     },
@@ -5335,9 +5335,9 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-18",
-        "tw-2026-12-26-0311-event-19",
-        "tw-2026-12-26-0311-event-20"
+        "tw-2026-12-26-1114-event-18",
+        "tw-2026-12-26-1114-event-19",
+        "tw-2026-12-26-1114-event-20"
       ],
       "sensitivityTags": []
     },
@@ -5360,9 +5360,9 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-18",
-        "tw-2026-12-26-0311-event-19",
-        "tw-2026-12-26-0311-event-20"
+        "tw-2026-12-26-1114-event-18",
+        "tw-2026-12-26-1114-event-19",
+        "tw-2026-12-26-1114-event-20"
       ],
       "sensitivityTags": []
     },
@@ -5385,9 +5385,9 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-18",
-        "tw-2026-12-26-0311-event-19",
-        "tw-2026-12-26-0311-event-20"
+        "tw-2026-12-26-1114-event-18",
+        "tw-2026-12-26-1114-event-19",
+        "tw-2026-12-26-1114-event-20"
       ],
       "sensitivityTags": []
     },
@@ -5410,9 +5410,9 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-18",
-        "tw-2026-12-26-0311-event-19",
-        "tw-2026-12-26-0311-event-20"
+        "tw-2026-12-26-1114-event-18",
+        "tw-2026-12-26-1114-event-19",
+        "tw-2026-12-26-1114-event-20"
       ],
       "sensitivityTags": []
     },
@@ -5435,9 +5435,9 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-18",
-        "tw-2026-12-26-0311-event-19",
-        "tw-2026-12-26-0311-event-20"
+        "tw-2026-12-26-1114-event-18",
+        "tw-2026-12-26-1114-event-19",
+        "tw-2026-12-26-1114-event-20"
       ],
       "sensitivityTags": []
     },
@@ -5460,9 +5460,9 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-18",
-        "tw-2026-12-26-0311-event-19",
-        "tw-2026-12-26-0311-event-20"
+        "tw-2026-12-26-1114-event-18",
+        "tw-2026-12-26-1114-event-19",
+        "tw-2026-12-26-1114-event-20"
       ],
       "sensitivityTags": []
     },
@@ -5485,14 +5485,14 @@
         "規則引擎不代表個人化投資建議"
       ],
       "relatedEventIds": [
-        "tw-2026-12-26-0311-event-16"
+        "tw-2026-12-26-1114-event-16"
       ],
       "sensitivityTags": []
     }
   ],
   "managerObservations": [
     {
-      "eventId": "tw-2026-12-26-0311-event-01",
+      "eventId": "tw-2026-12-26-1114-event-01",
       "eventTitle": "Semiconductor news source temporarily unavailable",
       "engine": "rule_based",
       "managerView": "規則引擎推論：這件事目前最值得追蹤的是 半導體、設備材料、先進製程。台灣相關分數 90/100，代表它可能牽動 台積電 2330、聯發科 2454、世芯-KY 3661、創意 3443、家登 3680，但仍需要用公司營收、法說會和訂單訊號確認。",
@@ -5525,7 +5525,7 @@
       ]
     },
     {
-      "eventId": "tw-2026-12-26-0311-event-02",
+      "eventId": "tw-2026-12-26-1114-event-02",
       "eventTitle": "Qnity Enters Agreement to Acquire Taiwan Campus to Meet Accelerating AI Demand for Advanced Chips and Advanced Packaging",
       "engine": "rule_based",
       "managerView": "規則引擎推論：這件事目前最值得追蹤的是 晶圓代工、半導體設備、材料。台灣相關分數 98/100，代表它可能牽動 台積電 2330、欣興 3037、環球晶 6488、家登 3680、帆宣 6196，但仍需要用公司營收、法說會和訂單訊號確認。",
@@ -5558,7 +5558,7 @@
       ]
     },
     {
-      "eventId": "tw-2026-12-26-0311-event-03",
+      "eventId": "tw-2026-12-26-1114-event-03",
       "eventTitle": "A &#8220;Second Skin&#8221; That Changes Color on Command: Ultrathin Display Stretches, Bends and Breathes",
       "engine": "rule_based",
       "managerView": "規則引擎推論：這件事目前最值得追蹤的是 晶圓代工、半導體設備、材料。台灣相關分數 98/100，代表它可能牽動 台積電 2330、欣興 3037、環球晶 6488、家登 3680、帆宣 6196，但仍需要用公司營收、法說會和訂單訊號確認。",
@@ -5591,7 +5591,7 @@
       ]
     },
     {
-      "eventId": "tw-2026-12-26-0311-event-04",
+      "eventId": "tw-2026-12-26-1114-event-04",
       "eventTitle": "Sivers Semiconductors Announces $5.8M Initial InP Laser Purchase Order from WT Microelectronics",
       "engine": "rule_based",
       "managerView": "規則引擎推論：這件事目前最值得追蹤的是 晶圓代工、半導體設備、材料。台灣相關分數 98/100，代表它可能牽動 台積電 2330、欣興 3037、環球晶 6488、家登 3680、帆宣 6196，但仍需要用公司營收、法說會和訂單訊號確認。",
@@ -5624,7 +5624,7 @@
       ]
     },
     {
-      "eventId": "tw-2026-12-26-0311-event-05",
+      "eventId": "tw-2026-12-26-1114-event-05",
       "eventTitle": "SIA Releases Statement on Congressional Passage of Semiconductor Export Control Legislation",
       "engine": "rule_based",
       "managerView": "規則引擎推論：這件事目前最值得追蹤的是 半導體、設備材料、先進製程。台灣相關分數 90/100，代表它可能牽動 台積電 2330、聯發科 2454、世芯-KY 3661、創意 3443、家登 3680，但仍需要用公司營收、法說會和訂單訊號確認。",
@@ -5657,7 +5657,7 @@
       ]
     },
     {
-      "eventId": "tw-2026-12-26-0311-event-06",
+      "eventId": "tw-2026-12-26-1114-event-06",
       "eventTitle": "Gigaphoton Enhances Laser Data Delivery Capabilities of Fabscape",
       "engine": "rule_based",
       "managerView": "規則引擎推論：這件事目前最值得追蹤的是 晶圓代工、半導體設備、材料。台灣相關分數 98/100，代表它可能牽動 台積電 2330、欣興 3037、環球晶 6488、家登 3680、帆宣 6196，但仍需要用公司營收、法說會和訂單訊號確認。",
@@ -5690,7 +5690,7 @@
       ]
     },
     {
-      "eventId": "tw-2026-12-26-0311-event-07",
+      "eventId": "tw-2026-12-26-1114-event-07",
       "eventTitle": "NVIDIA newsroom feed unavailable",
       "engine": "rule_based",
       "managerView": "規則引擎推論：這件事目前最值得追蹤的是 AI 晶片、先進封裝、伺服器代工。台灣相關分數 94/100，代表它可能牽動 台積電 2330、廣達 2382、緯創 3231、緯穎 6669、台光電 2383，但仍需要用公司營收、法說會和訂單訊號確認。",
@@ -5723,7 +5723,7 @@
       ]
     },
     {
-      "eventId": "tw-2026-12-26-0311-event-08",
+      "eventId": "tw-2026-12-26-1114-event-08",
       "eventTitle": "AMD newsroom feed unavailable",
       "engine": "rule_based",
       "managerView": "規則引擎推論：這件事目前最值得追蹤的是 AI 晶片、先進封裝、伺服器代工。台灣相關分數 94/100，代表它可能牽動 台積電 2330、廣達 2382、緯創 3231、緯穎 6669、台光電 2383，但仍需要用公司營收、法說會和訂單訊號確認。",
@@ -5756,7 +5756,7 @@
       ]
     },
     {
-      "eventId": "tw-2026-12-26-0311-event-09",
+      "eventId": "tw-2026-12-26-1114-event-09",
       "eventTitle": "TSMC press page metadata unavailable",
       "engine": "rule_based",
       "managerView": "規則引擎推論：這件事目前最值得追蹤的是 晶圓代工、半導體設備、材料。台灣相關分數 98/100，代表它可能牽動 台積電 2330、欣興 3037、環球晶 6488、家登 3680、帆宣 6196，但仍需要用公司營收、法說會和訂單訊號確認。",
@@ -5789,7 +5789,7 @@
       ]
     },
     {
-      "eventId": "tw-2026-12-26-0311-event-10",
+      "eventId": "tw-2026-12-26-1114-event-10",
       "eventTitle": "TWSE Press Release - Taiwan Stock Exchange Corporation",
       "engine": "rule_based",
       "managerView": "規則引擎推論：這件事目前最值得追蹤的是 半導體、航運、金融。台灣相關分數 99/100，代表它可能牽動 台積電 2330、長榮 2603、陽明 2609、國泰金 2882、聯電 2303，但仍需要用公司營收、法說會和訂單訊號確認。",
@@ -5822,7 +5822,7 @@
       ]
     },
     {
-      "eventId": "tw-2026-12-26-0311-event-11",
+      "eventId": "tw-2026-12-26-1114-event-11",
       "eventTitle": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "engine": "rule_based",
       "managerView": "規則引擎推論：這件事目前最值得追蹤的是 金融、出口公司、高估值成長股。台灣相關分數 64/100，代表它可能牽動 國泰金 2882、台積電 2330、廣達 2382、富邦金 2881、中信金 2891，但仍需要用公司營收、法說會和訂單訊號確認。",
@@ -5855,7 +5855,7 @@
       ]
     },
     {
-      "eventId": "tw-2026-12-26-0311-event-12",
+      "eventId": "tw-2026-12-26-1114-event-12",
       "eventTitle": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "engine": "rule_based",
       "managerView": "規則引擎推論：這件事目前最值得追蹤的是 金融、出口公司、高估值成長股。台灣相關分數 64/100，代表它可能牽動 國泰金 2882、台積電 2330、廣達 2382、富邦金 2881、中信金 2891，但仍需要用公司營收、法說會和訂單訊號確認。",
@@ -5888,7 +5888,7 @@
       ]
     },
     {
-      "eventId": "tw-2026-12-26-0311-event-13",
+      "eventId": "tw-2026-12-26-1114-event-13",
       "eventTitle": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
       "engine": "rule_based",
       "managerView": "規則引擎推論：這件事目前最值得追蹤的是 金融、出口公司、高估值成長股。台灣相關分數 64/100，代表它可能牽動 國泰金 2882、台積電 2330、廣達 2382、富邦金 2881、中信金 2891，但仍需要用公司營收、法說會和訂單訊號確認。",
@@ -5921,7 +5921,7 @@
       ]
     },
     {
-      "eventId": "tw-2026-12-26-0311-event-14",
+      "eventId": "tw-2026-12-26-1114-event-14",
       "eventTitle": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "engine": "rule_based",
       "managerView": "規則引擎推論：這件事目前最值得追蹤的是 金融、出口公司、高估值成長股。台灣相關分數 64/100，代表它可能牽動 國泰金 2882、台積電 2330、廣達 2382、富邦金 2881、中信金 2891，但仍需要用公司營收、法說會和訂單訊號確認。",
@@ -5954,7 +5954,7 @@
       ]
     },
     {
-      "eventId": "tw-2026-12-26-0311-event-15",
+      "eventId": "tw-2026-12-26-1114-event-15",
       "eventTitle": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "engine": "rule_based",
       "managerView": "規則引擎推論：這件事目前最值得追蹤的是 金融、出口公司、高估值成長股。台灣相關分數 64/100，代表它可能牽動 國泰金 2882、台積電 2330、廣達 2382、富邦金 2881、中信金 2891，但仍需要用公司營收、法說會和訂單訊號確認。",
@@ -5987,7 +5987,7 @@
       ]
     },
     {
-      "eventId": "tw-2026-12-26-0311-event-16",
+      "eventId": "tw-2026-12-26-1114-event-16",
       "eventTitle": "Press Releases",
       "engine": "rule_based",
       "managerView": "規則引擎推論：這件事目前最值得追蹤的是 出口供應鏈、硬體組裝、航運。台灣相關分數 78/100，代表它可能牽動 鴻海 2317、廣達 2382、緯創 3231、長榮 2603、陽明 2609，但仍需要用公司營收、法說會和訂單訊號確認。",
@@ -6020,7 +6020,7 @@
       ]
     },
     {
-      "eventId": "tw-2026-12-26-0311-event-17",
+      "eventId": "tw-2026-12-26-1114-event-17",
       "eventTitle": "EIA energy feed unavailable",
       "engine": "rule_based",
       "managerView": "規則引擎推論：這件事目前最值得追蹤的是 電源供應、散熱、電網設備。台灣相關分數 86/100，代表它可能牽動 台達電 2308、奇鋐 3017、雙鴻 3324、智邦 2345、康舒 6282，但仍需要用公司營收、法說會和訂單訊號確認。",
@@ -6053,7 +6053,7 @@
       ]
     },
     {
-      "eventId": "tw-2026-12-26-0311-event-18",
+      "eventId": "tw-2026-12-26-1114-event-18",
       "eventTitle": "The &#8216;ingenious strategy&#8217; behind most truckers&#8217; least favorite week of the year: International Roadcheck",
       "engine": "rule_based",
       "managerView": "規則引擎推論：這件事目前最值得追蹤的是 貨櫃航運、物流、出口供應鏈。台灣相關分數 74/100，代表它可能牽動 長榮 2603、陽明 2609、萬海 2615、華航 2610、長榮航 2618，但仍需要用公司營收、法說會和訂單訊號確認。",
@@ -6086,7 +6086,7 @@
       ]
     },
     {
-      "eventId": "tw-2026-12-26-0311-event-19",
+      "eventId": "tw-2026-12-26-1114-event-19",
       "eventTitle": "Why the Northeast is quietly running out of diesel",
       "engine": "rule_based",
       "managerView": "規則引擎推論：這件事目前最值得追蹤的是 貨櫃航運、物流、出口供應鏈。台灣相關分數 74/100，代表它可能牽動 長榮 2603、陽明 2609、萬海 2615、華航 2610、長榮航 2618，但仍需要用公司營收、法說會和訂單訊號確認。",
@@ -6119,7 +6119,7 @@
       ]
     },
     {
-      "eventId": "tw-2026-12-26-0311-event-20",
+      "eventId": "tw-2026-12-26-1114-event-20",
       "eventTitle": "Exclusive: Central Freight Lines to shut down after 96 years",
       "engine": "rule_based",
       "managerView": "規則引擎推論：這件事目前最值得追蹤的是 貨櫃航運、物流、出口供應鏈。台灣相關分數 74/100，代表它可能牽動 長榮 2603、陽明 2609、萬海 2615、華航 2610、長榮航 2618，但仍需要用公司營收、法說會和訂單訊號確認。",
@@ -6154,18 +6154,18 @@
   ],
   "sources": [
     {
-      "id": "tw-2026-12-26-0311-source-01",
+      "id": "tw-2026-12-26-1114-source-01",
       "title": "Semiconductor news source temporarily unavailable",
       "url": "https://feeds.reuters.com/reuters/technologyNews",
       "publisher": "Reuters",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "Reuters technology feed could not be parsed. Keep monitoring chip demand, export controls, and supplier commentary through primary filings. This fallback exists so the workflow can produce diagnostics instead of failing silently.",
       "sourceCategory": "semiconductor",
       "sourceId": "reuters-tech",
       "quality": "fallback"
     },
     {
-      "id": "tw-2026-12-26-0311-source-02",
+      "id": "tw-2026-12-26-1114-source-02",
       "title": "Qnity Enters Agreement to Acquire Taiwan Campus to Meet Accelerating AI Demand for Advanced Chips and Advanced Packaging",
       "url": "https://www.semiconductor-digest.com/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging",
       "publisher": "Semiconductor Digest",
@@ -6176,7 +6176,7 @@
       "quality": "media"
     },
     {
-      "id": "tw-2026-12-26-0311-source-03",
+      "id": "tw-2026-12-26-1114-source-03",
       "title": "A &#8220;Second Skin&#8221; That Changes Color on Command: Ultrathin Display Stretches, Bends and Breathes",
       "url": "https://www.semiconductor-digest.com/a-second-skin-that-changes-color-on-command-ultrathin-display-stretches-bends-and-breathes/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=a-second-skin-that-changes-color-on-command-ultrathin-display-stretches-bends-and-breathes",
       "publisher": "Semiconductor Digest",
@@ -6187,7 +6187,7 @@
       "quality": "media"
     },
     {
-      "id": "tw-2026-12-26-0311-source-04",
+      "id": "tw-2026-12-26-1114-source-04",
       "title": "Sivers Semiconductors Announces $5.8M Initial InP Laser Purchase Order from WT Microelectronics",
       "url": "https://www.semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics",
       "publisher": "Semiconductor Digest",
@@ -6198,7 +6198,7 @@
       "quality": "media"
     },
     {
-      "id": "tw-2026-12-26-0311-source-05",
+      "id": "tw-2026-12-26-1114-source-05",
       "title": "SIA Releases Statement on Congressional Passage of Semiconductor Export Control Legislation",
       "url": "https://www.semiconductor-digest.com/sia-releases-statement-on-congressional-passage-of-semiconductor-export-control-legislation/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=sia-releases-statement-on-congressional-passage-of-semiconductor-export-control-legislation",
       "publisher": "Semiconductor Digest",
@@ -6209,7 +6209,7 @@
       "quality": "media"
     },
     {
-      "id": "tw-2026-12-26-0311-source-06",
+      "id": "tw-2026-12-26-1114-source-06",
       "title": "Gigaphoton Enhances Laser Data Delivery Capabilities of Fabscape",
       "url": "https://www.semiconductor-digest.com/gigaphoton-enhances-laser-data-delivery-capabilities-of-fabscape/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=gigaphoton-enhances-laser-data-delivery-capabilities-of-fabscape",
       "publisher": "Semiconductor Digest",
@@ -6220,128 +6220,128 @@
       "quality": "media"
     },
     {
-      "id": "tw-2026-12-26-0311-source-07",
+      "id": "tw-2026-12-26-1114-source-07",
       "title": "NVIDIA newsroom feed unavailable",
       "url": "https://nvidianews.nvidia.com/news?pagetemplate=rss",
       "publisher": "NVIDIA",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "NVIDIA primary feed could not be parsed. Watch accelerator launches, networking updates, and supply-chain references. This fallback exists so the workflow can produce diagnostics instead of failing silently.",
       "sourceCategory": "Nvidia / AMD / Broadcom",
       "sourceId": "nvidia-news",
       "quality": "fallback"
     },
     {
-      "id": "tw-2026-12-26-0311-source-08",
+      "id": "tw-2026-12-26-1114-source-08",
       "title": "AMD newsroom feed unavailable",
       "url": "https://www.amd.com/en/newsroom/rss.xml",
       "publisher": "AMD",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "AMD primary feed could not be parsed. Monitor AI accelerator cadence, hyperscaler adoption, and server CPU demand. This fallback exists so the workflow can produce diagnostics instead of failing silently.",
       "sourceCategory": "Nvidia / AMD / Broadcom",
       "sourceId": "amd-news",
       "quality": "fallback"
     },
     {
-      "id": "tw-2026-12-26-0311-source-09",
+      "id": "tw-2026-12-26-1114-source-09",
       "title": "TSMC press page metadata unavailable",
       "url": "https://pr.tsmc.com/english/news?type=press",
       "publisher": "TSMC",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "TSMC press page metadata could not be retrieved. Check official monthly revenue, investor materials, and capex commentary. This fallback exists so the workflow can produce diagnostics instead of failing silently.",
       "sourceCategory": "TSMC / ASML / semiconductor equipment",
       "sourceId": "tsmc-pr",
       "quality": "fallback"
     },
     {
-      "id": "tw-2026-12-26-0311-source-10",
+      "id": "tw-2026-12-26-1114-source-10",
       "title": "TWSE Press Release - Taiwan Stock Exchange Corporation",
       "url": "https://www.twse.com.tw/en/news/newsList",
       "publisher": "TWSE",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "TWSE public page could not be parsed. Use MOPS and TWSE announcements to confirm exchange-level changes.",
       "sourceCategory": "Taiwan market / MOPS / TWSE",
       "sourceId": "twse-news",
       "quality": "official"
     },
     {
-      "id": "tw-2026-12-26-0311-source-11",
+      "id": "tw-2026-12-26-1114-source-11",
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
       "publisher": "Federal Reserve",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "sourceCategory": "macro / Fed / rates / FX",
       "sourceId": "fed-rss",
       "quality": "official"
     },
     {
-      "id": "tw-2026-12-26-0311-source-12",
+      "id": "tw-2026-12-26-1114-source-12",
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
       "publisher": "Federal Reserve",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "sourceCategory": "macro / Fed / rates / FX",
       "sourceId": "fed-rss",
       "quality": "official"
     },
     {
-      "id": "tw-2026-12-26-0311-source-13",
+      "id": "tw-2026-12-26-1114-source-13",
       "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
       "publisher": "Federal Reserve",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
       "sourceCategory": "macro / Fed / rates / FX",
       "sourceId": "fed-rss",
       "quality": "official"
     },
     {
-      "id": "tw-2026-12-26-0311-source-14",
+      "id": "tw-2026-12-26-1114-source-14",
       "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
       "publisher": "Federal Reserve",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "sourceCategory": "macro / Fed / rates / FX",
       "sourceId": "fed-rss",
       "quality": "official"
     },
     {
-      "id": "tw-2026-12-26-0311-source-15",
+      "id": "tw-2026-12-26-1114-source-15",
       "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
       "publisher": "Federal Reserve",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "sourceCategory": "macro / Fed / rates / FX",
       "sourceId": "fed-rss",
       "quality": "official"
     },
     {
-      "id": "tw-2026-12-26-0311-source-16",
+      "id": "tw-2026-12-26-1114-source-16",
       "title": "Press Releases",
       "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases",
       "publisher": "USTR",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "Press releases are added to the USTR website as they are released. See the most current updates below, and check back on a regular basis for USTR news.",
       "sourceCategory": "geopolitics / trade policy",
       "sourceId": "ustr-press",
       "quality": "official"
     },
     {
-      "id": "tw-2026-12-26-0311-source-17",
+      "id": "tw-2026-12-26-1114-source-17",
       "title": "EIA energy feed unavailable",
       "url": "https://www.eia.gov/todayinenergy/rss.php",
       "publisher": "U.S. Energy Information Administration",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "EIA feed could not be parsed. Monitor energy prices and power availability for data-center and manufacturing cost pressure. This fallback exists so the workflow can produce diagnostics instead of failing silently.",
       "sourceCategory": "energy",
       "sourceId": "eia-today",
       "quality": "fallback"
     },
     {
-      "id": "tw-2026-12-26-0311-source-18",
+      "id": "tw-2026-12-26-1114-source-18",
       "title": "The &#8216;ingenious strategy&#8217; behind most truckers&#8217; least favorite week of the year: International Roadcheck",
       "url": "https://www.freightwaves.com/news/the-ingenious-strategy-behind-most-truck-drivers-least-favorite-week-of-the-year",
       "publisher": "FreightWaves",
@@ -6352,7 +6352,7 @@
       "quality": "media"
     },
     {
-      "id": "tw-2026-12-26-0311-source-19",
+      "id": "tw-2026-12-26-1114-source-19",
       "title": "Why the Northeast is quietly running out of diesel",
       "url": "https://www.freightwaves.com/news/why-the-northeast-is-quietly-running-out-of-diesel",
       "publisher": "FreightWaves",
@@ -6363,7 +6363,7 @@
       "quality": "media"
     },
     {
-      "id": "tw-2026-12-26-0311-source-20",
+      "id": "tw-2026-12-26-1114-source-20",
       "title": "Exclusive: Central Freight Lines to shut down after 96 years",
       "url": "https://www.freightwaves.com/news/exclusive-central-freight-lines-to-shut-down-after-96-years",
       "publisher": "FreightWaves",
@@ -6374,7 +6374,7 @@
       "quality": "media"
     },
     {
-      "id": "tw-2026-12-26-0311-source-21",
+      "id": "tw-2026-12-26-1114-source-21",
       "title": "Warehouse cramming is about to begin — Freightonomics",
       "url": "https://www.freightwaves.com/news/warehouse-cramming-is-about-to-begin-freightonomics",
       "publisher": "FreightWaves",
@@ -6385,7 +6385,7 @@
       "quality": "media"
     },
     {
-      "id": "tw-2026-12-26-0311-source-22",
+      "id": "tw-2026-12-26-1114-source-22",
       "title": "Seasonality pushing rejections and rates higher ahead of the Fourth",
       "url": "https://www.freightwaves.com/news/seasonality-pushing-rejections-and-rates-higher-ahead-of-the-fourth",
       "publisher": "FreightWaves",
@@ -6396,29 +6396,29 @@
       "quality": "media"
     },
     {
-      "id": "tw-2026-12-26-0311-source-23",
+      "id": "tw-2026-12-26-1114-source-23",
       "title": "Memory market feed unavailable",
       "url": "https://www.trendforce.com/presscenter/rss",
       "publisher": "TrendForce",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "Memory market RSS could not be parsed. Track HBM pricing, DRAM cycle, and server memory demand through supplier reports. This fallback exists so the workflow can produce diagnostics instead of failing silently.",
       "sourceCategory": "memory / HBM / DRAM",
       "sourceId": "trendforce",
       "quality": "fallback"
     },
     {
-      "id": "tw-2026-12-26-0311-source-24",
+      "id": "tw-2026-12-26-1114-source-24",
       "title": "MOPS metadata unavailable",
       "url": "https://mops.twse.com.tw/mops/web/index",
       "publisher": "MOPS",
-      "publishedAt": "2026-12-25T19:11:43.385Z",
+      "publishedAt": "2026-12-26T03:14:30.005Z",
       "summary": "MOPS public website metadata could not be parsed. Company material information remains the primary verification source.",
       "sourceCategory": "company IR / press release",
       "sourceId": "mops",
       "quality": "official"
     },
     {
-      "id": "tw-2026-12-26-0311-source-25",
+      "id": "tw-2026-12-26-1114-source-25",
       "title": "Maroc Telecom to merge Moov Africa and Celtiis in Benin",
       "url": "https://www.datacenterdynamics.com/en/news/maroc-telecom-to-merge-moov-africa-and-celtiis-in-benin/",
       "publisher": "Data Center Dynamics",
@@ -6429,7 +6429,7 @@
       "quality": "media"
     },
     {
-      "id": "tw-2026-12-26-0311-source-26",
+      "id": "tw-2026-12-26-1114-source-26",
       "title": "Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh",
       "url": "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh/",
       "publisher": "Data Center Dynamics",
@@ -6440,7 +6440,7 @@
       "quality": "media"
     },
     {
-      "id": "tw-2026-12-26-0311-source-27",
+      "id": "tw-2026-12-26-1114-source-27",
       "title": "Megaspeed to face criminal charges in Singapore - report",
       "url": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report/",
       "publisher": "Data Center Dynamics",
@@ -6451,7 +6451,7 @@
       "quality": "media"
     },
     {
-      "id": "tw-2026-12-26-0311-source-28",
+      "id": "tw-2026-12-26-1114-source-28",
       "title": "Kioxia studying cosmic radiation fault tolerance firmware for SSDs in low Earth orbit",
       "url": "https://www.datacenterdynamics.com/en/news/kioxia-studying-cosmic-radiation-fault-tolerance-firmware-for-ssds-in-low-earth-orbit/",
       "publisher": "Data Center Dynamics",
@@ -6462,7 +6462,7 @@
       "quality": "media"
     },
     {
-      "id": "tw-2026-12-26-0311-source-29",
+      "id": "tw-2026-12-26-1114-source-29",
       "title": "Out now: The End of Year Supplement 2026",
       "url": "https://www.datacenterdynamics.com/en/news/out-now-the-end-of-year-supplement-2026/",
       "publisher": "Data Center Dynamics",
